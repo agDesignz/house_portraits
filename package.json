@@ -1,0 +1,14 @@
+{
+  "name": "house_portraits",
+  "version": "1.0.0",
+  "description": "HTML build for WP site",
+  "main": "index.js",
+  "author": "agdesignz",
+  "license": "MIT",
+  "scripts": {
+    "dev": "sass --watch styles/main.scss dev-assets/main.css"
+  },
+  "devDependencies": {
+    "sass": "^1.93.2"
+  }
+}

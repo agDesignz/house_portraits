@@ -1,0 +1,57 @@
+// THEME VARIABLES
+// $black: var(--wp--preset--color--black);
+// $darkGray: var(--wp--preset--color--dark-gray);
+// $gray: var(--wp--preset--color--gray);
+// $offWhite: var(--wp--preset--color--off-white);
+// $transparentOffWhite: var(--wp--preset--color--transparent-off-white);
+// $white: var(--wp--preset--color--white);
+// $red: var(--wp--preset--color--red);
+// $darkOrange: var(--wp--preset--color--dark-orange);
+// $blue: var(--wp--preset--color--blue);
+// $lightBlue: var(--wp--preset--color--light-blue);
+// $darkRadial: var(--wp--preset--gradient--dark-radial);
+
+// Color Palette
+$black: #090b0b;
+$darkGray: #262829;
+$gray: #94a4a4;
+$offWhite: #e3e7e7;
+$transparentOffWhite: #e3e7e71f;
+$white: #f0f4f4;
+$red: #fa5000;
+$darkOrange: #ff5e23;
+$blue: #4c91dd;
+$lightBlue: #a6c8ee;
+
+// Gradients
+$darkRadial: radial-gradient(
+  at center top,
+  rgba(38, 40, 41, 0.92),
+  rgba(9, 11, 11, 0.9)
+);
+$blueRadial: radial-gradient(
+  at center top,
+  rgba(166, 200, 238, 1),
+  rgba(77, 146, 221, 1)
+);
+$redSky: linear-gradient(180deg, rgba(77, 146, 221, 1), rgba(255, 95, 35, 1));
+$lightSky: linear-gradient(
+  180deg,
+  rgba(227, 231, 231, 1),
+  rgba(77, 146, 221, 1)
+);
+
+$imgShadow: 0 0.5rem 1rem rgba($darkGray, 0.5);
+
+$bg-img: url("../../images/hero-2000.jpg");
+
+// // FONTS
+$font-primary: sans-serif;
+$font-secondary: monospace;
+$default-font-size: 2rem;
+
+// $font-dark: $gray;
+$font-light: $offWhite;
+
+// // OTHER COLORS
+$header-border: $transparentOffWhite;

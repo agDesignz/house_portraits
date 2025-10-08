@@ -1,0 +1,19 @@
+@use "../abstracts/variables" as v;
+
+.block-editor-block-list__layout .block-editor-block-list__block {
+  &::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(
+        at center top,
+        rgba(15, 16, 16, 0.9),
+        rgba(4, 4, 4, 1)
+      ),
+      v.$bg-img;
+    z-index: -1;
+  }
+}

@@ -1,0 +1,17 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+.site-header {
+  @include m.respond(bp-md) {
+    border-right: 1px solid v.$transparentOffWhite;
+    padding-right: 2.5rem;
+    height: 100%;
+  }
+  &__container {
+    // height: 100%;
+  }
+
+  &__tag {
+    // margin-bottom: 2.5rem;
+  }
+}
