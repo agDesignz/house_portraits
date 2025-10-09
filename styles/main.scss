@@ -2,7 +2,8 @@
 @use "abstracts/variables";
 
 @use "base/base";
+@use "base/body";
 // @use "base/typography";
-// @use "base/utilities";
+@use "base/utilities";
 
-// @use "modules/site-header";
+@use "modules/site-header";

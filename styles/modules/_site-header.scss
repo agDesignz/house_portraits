@@ -2,16 +2,60 @@
 @use "../abstracts/mixins" as m;
 
 .site-header {
+  background: linear-gradient(to bottom right, v.$black, v.$darkGray);
+  height: 100%;
+  width: 100%;
+  padding: 5%;
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
   @include m.respond(bp-md) {
-    border-right: 1px solid v.$transparentOffWhite;
-    padding-right: 2.5rem;
-    height: 100%;
+    // border-right: 1px solid v.$transparentOffWhite;
+    position: relative;
+    padding: 0;
+    background: none;
   }
-  &__container {
-    // height: 100%;
+  &__brand {
+    display: grid;
+    gap: 1rem;
+    grid-template-rows: auto auto;
+    max-width: 24rem;
+    font-size: 1.5rem;
+
+    @include m.respond(bp-sm) {
+      max-width: 30rem;
+    }
   }
 
-  &__tag {
-    // margin-bottom: 2.5rem;
+  &__logo {
+    width: 100%;
+  }
+
+  &__menu {
+    margin-top: 1rem;
+    list-style: none;
+    display: grid;
+    grid-auto-rows: max-content;
+    gap: 2rem;
+  }
+
+  & a {
+    &,
+    &:link,
+    &:visited {
+      display: inline-block;
+      text-decoration: none;
+      color: inherit;
+      font-size: 2rem;
+    }
+
+    &:active,
+    &:hover {
+      color: v.$blue;
+      transition: all 0.2s;
+    }
   }
 }

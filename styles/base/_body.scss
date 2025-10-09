@@ -1,0 +1,31 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+body {
+  background: radial-gradient(
+      at center top,
+      rgba(15, 16, 16, 0.9),
+      rgba(4, 4, 4, 0.95)
+    ),
+    v.$bg-img;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  color: v.$font-light;
+
+  // from page-layout
+  // grid-template-columns: 1fr;
+  // grid-template-rows: auto auto auto;
+  gap: 1rem;
+  min-height: 100vh;
+  position: relative;
+
+  @include m.respond(bp-md) {
+    padding: 5%;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: 1fr;
+    grid-auto-rows: max-content;
+    gap: 5%;
+  }
+}
