@@ -12,6 +12,8 @@ body {
   background-position: center;
   background-size: cover;
   color: v.$font-light;
+  display: grid;
+  grid-template-rows: auto auto auto;
 
   // from page-layout
   // grid-template-columns: 1fr;
@@ -22,7 +24,7 @@ body {
 
   @include m.respond(bp-md) {
     padding: 5%;
-    display: grid;
+
     grid-template-columns: auto 1fr;
     grid-template-rows: 1fr;
     grid-auto-rows: max-content;
