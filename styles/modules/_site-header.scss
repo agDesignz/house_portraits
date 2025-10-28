@@ -2,36 +2,111 @@
 @use "../abstracts/mixins" as m;
 
 .site-header {
-  background: linear-gradient(to bottom right, v.$black, v.$darkGray);
-  height: 100%;
+  // background: linear-gradient(to bottom right, v.$black, v.$darkGray);
+  // height: 100%;
   width: 100%;
-  padding: 5%;
-  position: fixed;
+  padding: 2rem;
+  // position: fixed;
   display: flex;
-  flex-direction: column;
+  // flex-direction: column;
   justify-content: space-between;
   align-items: center;
 
   @include m.respond(bp-md) {
     // border-right: 1px solid v.$transparentOffWhite;
-    position: relative;
+    // position: relative;
     padding: 0;
     background: none;
   }
-  &__brand {
-    display: grid;
-    gap: 1rem;
-    grid-template-rows: auto auto;
-    max-width: 24rem;
-    font-size: 1.5rem;
+  // &__brand {
+  // display: flex;
+  //   display: grid;
+  //   gap: 1rem;
+  //   grid-template-rows: auto auto;
+  //   max-width: 24rem;
+  //   font-size: 1.5rem;
 
-    @include m.respond(bp-sm) {
-      max-width: 30rem;
+  //   @include m.respond(bp-sm) {
+  //     max-width: 30rem;
+  //   }
+  // }
+
+  &__logo {
+    width: 10rem;
+
+    & > img {
+      width: 100%;
     }
   }
 
-  &__logo {
-    width: 100%;
+  &__nav-input {
+    display: none;
+  }
+
+  &__nav-icon {
+    position: relative;
+    display: block;
+    z-index: 100;
+
+    &,
+    &::after,
+    &::before {
+      width: 5rem;
+      height: 3px;
+      background-color: v.$white;
+      border-radius: 50px;
+    }
+
+    &::after,
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      transition: all 0.2s;
+    }
+
+    &::before {
+      top: -1.8rem;
+    }
+
+    &::after {
+      top: 1.7rem;
+    }
+  }
+
+  &__nav-input:checked + &__nav-icon {
+    background-color: transparent;
+  }
+
+  &__nav-input:checked + &__nav-icon::before {
+    top: 0;
+    transform: rotate(135deg);
+  }
+  &__nav-input:checked + &__nav-icon::after {
+    top: 0;
+    transform: rotate(-135deg);
+  }
+
+  &__nav-menu {
+    // display: none;
+    transform: translateX(-100%);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    padding: 2rem;
+    // padding-top: 11rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2.6rem;
+    background: linear-gradient(to bottom right, v.$black, v.$darkGray);
+    transition: transform 0.5s ease-out 0.1s;
+  }
+
+  &__nav-input:checked ~ &__nav-menu {
+    transform: none;
   }
 
   &__menu {

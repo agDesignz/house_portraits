@@ -13,7 +13,7 @@ body {
   background-size: cover;
   color: v.$font-light;
   display: grid;
-  grid-template-rows: auto auto auto;
+  grid-template-rows: min-content auto auto;
 
   // from page-layout
   // grid-template-columns: 1fr;
