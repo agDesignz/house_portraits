@@ -23,11 +23,11 @@ body {
   position: relative;
 
   @include m.respond(bp-md) {
-    padding: 5%;
+    padding: 5rem;
 
     grid-template-columns: auto 1fr;
     grid-template-rows: 1fr;
     grid-auto-rows: max-content;
-    gap: 5%;
+    gap: 5rem;
   }
 }

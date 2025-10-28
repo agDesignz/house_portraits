@@ -1,0 +1,122 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+.nav {
+  height: 100%;
+  &__input {
+    display: none;
+  }
+
+  &__icon {
+    position: relative;
+    display: block;
+    z-index: 100;
+    width: 5rem;
+    height: 5rem;
+    cursor: pointer;
+
+    @include m.respond(bp-md) {
+      display: none;
+    }
+
+    & > span {
+      position: relative;
+      margin-top: 2.5rem;
+      &,
+      &::after,
+      &::before {
+        display: inline-block;
+        width: 5rem;
+        height: 3px;
+        background-color: v.$white;
+        border-radius: 50px;
+      }
+
+      &::after,
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        transition: all 0.2s;
+      }
+
+      &::before {
+        top: -1.8rem;
+      }
+
+      &::after {
+        top: 1.7rem;
+      }
+    }
+  }
+
+  &__input:checked + &__icon > span {
+    & {
+      background-color: transparent;
+    }
+
+    &::before {
+      top: 0;
+      transform: rotate(135deg);
+    }
+    &::after {
+      top: 0;
+      transform: rotate(-135deg);
+    }
+  }
+
+  &__display {
+    display: none;
+    transform: translateX(-100%);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    padding: 10rem 2rem 2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2.6rem;
+    background: linear-gradient(to bottom right, v.$black, v.$darkGray);
+    transition: transform 0.5s ease-out 0.1s;
+
+    @include m.respond(bp-md) {
+      position: relative;
+      padding: 0;
+      width: auto;
+      height: 100%;
+      transform: none;
+      background: none;
+    }
+  }
+
+  &__input:checked ~ &__display {
+    transform: none;
+  }
+
+  &__menu {
+    margin-top: 1rem;
+    list-style: none;
+    display: grid;
+    grid-auto-rows: max-content;
+    gap: 2rem;
+  }
+
+  & a {
+    &,
+    &:link,
+    &:visited {
+      display: inline-block;
+      text-decoration: none;
+      color: inherit;
+      font-size: 2rem;
+    }
+
+    &:active,
+    &:hover {
+      color: v.$blue;
+      transition: all 0.2s;
+    }
+  }
+}
