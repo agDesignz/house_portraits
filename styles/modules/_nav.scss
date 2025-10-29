@@ -117,12 +117,13 @@
       display: inline-block;
       text-decoration: none;
       color: inherit;
-      font-size: 2rem;
+      font-family: v.$font-secondary;
+      font-size: 3rem;
     }
 
     &:active,
     &:hover {
-      color: v.$blue;
+      color: v.$gray;
       transition: all 0.2s;
     }
   }
