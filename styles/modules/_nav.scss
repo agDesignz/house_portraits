@@ -73,10 +73,10 @@
     left: 0;
     width: 100vw;
     height: 100vh;
-    padding: 10rem 2rem 2rem 2rem;
+    padding: 2rem;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    // justify-content: space-between;
     gap: 2.6rem;
     background: linear-gradient(to bottom right, v.$black, v.$darkGray);
     transition: transform 0.5s ease-out 0.1s;
@@ -96,11 +96,18 @@
   }
 
   &__menu {
-    margin-top: 1rem;
     list-style: none;
-    display: grid;
-    grid-auto-rows: max-content;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     gap: 2rem;
+
+    @include m.respond(bp-md) {
+      justify-content: flex-start;
+      align-items: flex-start;
+    }
   }
 
   & a {

@@ -5,10 +5,10 @@
   // background: linear-gradient(to bottom right, v.$black, v.$darkGray);
   // height: 100%;
   width: 100%;
-  padding: 2rem;
+  // padding: 2rem;
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  // align-items: center;
 
   @include m.respond(bp-md) {
     border-right: 1px solid v.$transparentOffWhite;
@@ -16,7 +16,7 @@
     padding: 0;
     padding-right: 5rem;
     background: none;
-    gap: 3rem;
+    gap: 5rem;
   }
   // &__brand {
   // display: flex;
@@ -33,6 +33,10 @@
 
   &__logo {
     width: 10rem;
+
+    @include m.respond(bp-md) {
+      width: 20rem;
+    }
 
     & > img {
       width: 100%;
