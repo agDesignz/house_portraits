@@ -20,14 +20,7 @@ html {
 
 body {
   box-sizing: border-box;
-
   line-height: 1.2;
-
-  & footer {
-    @include m.respond(bp-md) {
-      grid-column: 1 / -1;
-    }
-  }
 }
 
 // .admin-bar .sticky {
