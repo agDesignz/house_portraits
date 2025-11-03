@@ -105,7 +105,6 @@
     gap: 2rem;
 
     @include m.respond(bp-md) {
-      justify-content: flex-start;
       align-items: flex-start;
     }
   }
