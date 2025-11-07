@@ -1,0 +1,31 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+.socials {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+
+  @include m.respond(bp-md) {
+    justify-content: flex-start;
+  }
+
+  &__link {
+    width: v.$si-size;
+    height: v.$si-size;
+    background: v.$si-bg;
+
+    &:active,
+    &:hover {
+      background: v.$gray;
+    }
+
+    &--facebook {
+      mask: url(../images/SVG/facebook-round-svgrepo-com.svg) no-repeat center;
+    }
+
+    &--insta {
+      mask: url(../images/SVG/instagram-round-svgrepo-com.svg) no-repeat center;
+    }
+  }
+}
