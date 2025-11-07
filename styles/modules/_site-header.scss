@@ -11,13 +11,14 @@
     padding: 0;
     padding-right: 5rem;
     background: none;
+    gap: v.$side-gap;
   }
 
   &__logo {
     width: 10rem;
 
     @include m.respond(bp-md) {
-      width: 20rem;
+      width: 16rem;
     }
 
     & > img {
