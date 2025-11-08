@@ -1,4 +1,31 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
 .work {
   font-size: 2.6rem;
   font-weight: 200;
+  display: grid;
+  gap: 3.5rem;
+
+  @include m.respond(bp-sm) {
+    grid-template-columns: 1fr 40%;
+  }
+
+  @include m.respond(bp-md) {
+  }
+
+  @include m.respond(bp-lg) {
+    gap: 5rem;
+    grid-template-columns: 1fr 50%;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  &__link {
+    margin-top: auto;
+  }
 }
