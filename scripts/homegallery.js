@@ -14,7 +14,8 @@ const homeImgs = [
 
 const imgArr = homeImgs
   .map(
-    (nom) => `<fig class="home-page__figure"><img src="images/${nom}"/></fig>`
+    (nom) =>
+      `<figure class="home-page__figure"><img src="images/${nom}"/></figure>`
   )
   .join("");
 console.log(imgArr);
