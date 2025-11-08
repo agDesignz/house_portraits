@@ -1,19 +1,13 @@
 @use "../abstracts/variables" as v;
 @use "../abstracts/mixins" as m;
 
-.home-page {
+.home-gallery {
   display: flex;
-  flex-direction: column;
-  gap: 5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
 
-  &__gallery {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
-
-    @include m.respond(bp-md) {
-      gap: 2rem;
-    }
+  @include m.respond(bp-md) {
+    gap: 2rem;
   }
 
   &__figure {

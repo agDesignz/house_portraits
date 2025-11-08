@@ -1,4 +1,4 @@
-const homeGallery = document.querySelector("#home-page__gallery");
+const homeGallery = document.querySelector("#home-gallery");
 
 const homeImgs = [
   "bg-home-1.jpg",
@@ -15,7 +15,7 @@ const homeImgs = [
 const imgArr = homeImgs
   .map(
     (nom) =>
-      `<figure class="home-page__figure"><img src="images/${nom}"/></figure>`
+      `<figure class="home-gallery__figure"><img src="images/${nom}"/></figure>`
   )
   .join("");
 console.log(imgArr);

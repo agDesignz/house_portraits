@@ -1,0 +1,7 @@
+@use "../abstracts/mixins" as m;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
