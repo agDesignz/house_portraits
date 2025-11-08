@@ -1,0 +1,30 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+.home-page {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+
+  &__gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    @include m.respond(bp-md) {
+      gap: 2rem;
+    }
+  }
+
+  &__figure {
+    height: 15rem;
+
+    @include m.respond(bp-md) {
+      height: 18rem;
+    }
+
+    & img {
+      height: 100%;
+    }
+  }
+}
