@@ -1,6 +1,12 @@
+@use "../abstracts/mixins" as m;
+
 .site-footer {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 2rem;
+  padding: 2rem 0;
+
+  @include m.respond(bp-md) {
+    justify-content: flex-start;
+  }
 }

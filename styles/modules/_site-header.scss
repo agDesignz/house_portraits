@@ -6,7 +6,7 @@
   justify-content: space-between;
 
   @include m.respond(bp-md) {
-    border-right: 1px solid v.$transparentOffWhite;
+    // border-right: 1px solid v.$transparentOffWhite;
     flex-direction: column;
     padding: 0;
     padding-right: 5rem;
