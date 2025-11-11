@@ -4,28 +4,35 @@
 .work {
   font-size: 2.6rem;
   font-weight: 200;
-  display: grid;
-  gap: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: v.$gap-sm;
 
   @include m.respond(bp-sm) {
     grid-template-columns: 1fr 40%;
   }
 
   @include m.respond(bp-md) {
+    gap: v.$gap-md;
+    max-width: 76rem;
   }
 
   @include m.respond(bp-lg) {
-    gap: 5rem;
-    grid-template-columns: 1fr 50%;
+    gap: v.$gap-lg;
   }
 
   &__content {
     display: flex;
     flex-direction: column;
-    gap: 3rem;
+    gap: 1.2rem;
   }
 
   &__link {
-    margin-top: auto;
+    margin: auto auto 1.6rem;
+  }
+
+  &__image {
+    max-width: 40rem;
+    margin: auto;
   }
 }

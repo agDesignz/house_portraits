@@ -1,7 +1,19 @@
+@use "../abstracts/variables" as v;
+
 @use "../abstracts/mixins" as m;
 
 .page {
   display: flex;
   flex-direction: column;
-  gap: 5rem;
+  gap: v.$gap-sm;
+  margin-bottom: v.$gap-lg;
+
+  @include m.respond(bp-md) {
+    gap: v.$gap-md;
+    align-items: center;
+  }
+
+  @include m.respond(bp-lg) {
+    gap: v.$gap-lg;
+  }
 }
