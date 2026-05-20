@@ -1,3 +1,5 @@
+@use "./mixins" as m;
+
 // THEME VARIABLES
 // $black: var(--wp--preset--color--black);
 // $darkGray: var(--wp--preset--color--dark-gray);
@@ -14,14 +16,14 @@
 // Color Palette
 $black: #090b0b;
 $darkGray: #262829;
-$gray: #94a4a4;
-$offWhite: #e3e7e7;
-$transparentOffWhite: #e3e7e71f;
-$white: #f0f4f4;
-$red: #fa5000;
-$darkOrange: #ff5e23;
-$blue: #4c91dd;
-$lightBlue: #a6c8ee;
+$gray: #bcaa99; // Khaki/Beige
+$offWhite: #e0e0ce;
+$transparentOffWhite: #f9ea9a1f;
+$white: #fffce8;
+$green: #b1b695;
+$sarkGreen: #09230e;
+$gold: #fbb13c;
+$lightGold: #f9ea9a;
 
 // Gradients
 $darkRadial: radial-gradient(
@@ -59,7 +61,7 @@ $font-light: $offWhite;
 // // OTHER COLORS
 $header-border: $transparentOffWhite;
 
-// SPACING
+// Sizes
 // $side-gap: 8.5rem;
 $gap-sm: 3.5rem;
 $gap-md: 5rem;
@@ -68,4 +70,4 @@ $gap-lg: 8.5rem;
 // Social Icons
 $si-size: 3.5rem;
 $si-bg: $offWhite;
-$si-bg-hov: $gray;
+// $si-bg-hov: $gray;

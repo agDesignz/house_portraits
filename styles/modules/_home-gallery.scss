@@ -13,8 +13,16 @@
   &__figure {
     height: 15rem;
 
-    @include m.respond(bp-md) {
+    @include m.respond(bp-sm) {
       height: 18rem;
+    }
+
+    @include m.respond(bp-md) {
+      height: 21rem;
+    }
+
+    @include m.respond(bp-xl) {
+      height: 24rem;
     }
 
     & img {

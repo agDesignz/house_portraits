@@ -9,10 +9,15 @@
 
   @include m.respond(bp-md) {
     gap: v.$gap-md;
-    align-items: center;
+    // align-items: center;
   }
 
   @include m.respond(bp-lg) {
     gap: v.$gap-lg;
+  }
+
+  &__title {
+    display: flex;
+    align-items: end;
   }
 }

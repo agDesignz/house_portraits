@@ -6,7 +6,7 @@
   justify-content: space-between;
 
   @include m.respond(bp-md) {
-    // border-right: 1px solid v.$transparentOffWhite;
+    width: 20vw;
     flex-direction: column;
     padding: 0;
     padding-right: 5rem;
@@ -15,14 +15,16 @@
   }
 
   &__logo {
-    width: 10rem;
+    // height: v.$logo-height;
 
-    @include m.respond(bp-md) {
-      width: 16rem;
-    }
+    // @include m.respond(bp-md) {
+    //   // width: 16rem;
+    //   height: 5rem;
+    // }
 
     & > img {
-      width: 100%;
+      // width: 100%;
+      height: 100%;
     }
   }
 }

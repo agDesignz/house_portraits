@@ -38,3 +38,10 @@
 //   padding-top: 10%;
 //   padding-bottom: 10%;
 // }
+
+.u-logo-height {
+  height: 5rem;
+  @include m.respond(bp-md) {
+    height: 10rem;
+  }
+}

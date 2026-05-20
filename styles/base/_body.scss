@@ -26,6 +26,10 @@ body {
     column-gap: 5rem;
   }
 
+  @include m.respond(bp-xl) {
+    padding: 5rem 12rem 0 12rem;
+  }
+
   & header {
     width: 100%;
     margin-bottom: 2.5rem;
