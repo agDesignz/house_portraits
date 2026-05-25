@@ -119,12 +119,13 @@
       text-decoration: none;
       color: inherit;
       font-family: v.$font-secondary;
+      // font-weight: 100;
       font-size: 3rem;
     }
 
     &:active,
     &:hover {
-      color: v.$gray;
+      color: v.$gold;
       transition: all 0.2s;
     }
   }

@@ -2,12 +2,8 @@
 @use "../abstracts/mixins" as m;
 
 body {
-  background: radial-gradient(
-      at center top,
-      rgba(15, 16, 16, 0.9),
-      rgba(4, 4, 4, 0.95)
-    ),
-    v.$bg-img;
+  // background: radial-gradient(at center top, v.$green, v.$darkGreen);
+  background: linear-gradient(to bottom, v.$lightGreen, v.$darkGreen);
   background-attachment: fixed;
   background-position: center;
   background-size: cover;

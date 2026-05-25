@@ -5,6 +5,14 @@
   display: flex;
   justify-content: space-between;
 
+  &__brand {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    font-family: v.$font-primary;
+    font-weight: 100;
+  }
+
   @include m.respond(bp-md) {
     width: 20vw;
     flex-direction: column;
@@ -15,16 +23,24 @@
   }
 
   &__logo {
-    // height: v.$logo-height;
+    height: 6rem;
 
-    // @include m.respond(bp-md) {
-    //   // width: 16rem;
-    //   height: 5rem;
-    // }
+    @include m.respond(bp-md) {
+      height: 10rem;
+    }
 
-    & > img {
+    & > svg {
       // width: 100%;
       height: 100%;
+      // stroke: v.$offWhite;
+      stroke: v.$offWhite;
+      fill: v.$offWhite;
+
+      &:active,
+      &:hover {
+        stroke: v.$gold;
+        fill: v.$gold;
+      }
     }
   }
 }
