@@ -14,11 +14,11 @@
   }
 
   @include m.respond(bp-md) {
-    width: 20vw;
+    // width: 20vw;
     flex-direction: column;
-    padding: 0;
-    padding-right: 5rem;
-    background: none;
+    // padding: 0;
+    // padding-right: 5rem;
+    // background: none;
     gap: v.$gap-lg;
   }
 
