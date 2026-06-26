@@ -25,11 +25,11 @@ body {
   }
 
   & header {
-    width: 100%;
+    // width: 100%;
     margin-bottom: 2.5rem;
     @include m.respond(bp-md) {
-      width: 25vw;
-      min-width: 20rem;
+      // width: 25vw;
+      // min-width: 20rem;
     }
   }
 
